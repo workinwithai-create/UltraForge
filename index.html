@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UltraForge — Ultimate multi-chair live step-grid desk</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="tap-overlay">Tap to start audio<br><small>iOS: silent switch mutes Web Audio</small></div>
+<header>
+  <h1>UltraForge</h1>
+  <div id="status">Tap to start · loading samples…</div>
+</header>
+<section class="controls">
+  <label>BPM <input id="bpm" type="number" min="60" max="180" value="92"></label>
+  <label>Key <select id="key">
+    <option value="Am">A minor</option>
+    <option value="C">C major</option>
+    <option value="Dm">D minor</option>
+    <option value="Em">E minor</option>
+    <option value="G">G major</option>
+    <option value="F">F major</option>
+  </select></label>
+  <label>Chords <input id="chords" value="Am F C G" placeholder="Am F C G"></label>
+  <label>Bars <select id="bars"><option value="4">4</option><option value="8" selected>8</option><option value="16">16</option></select></label>
+  <label>Swing <input id="swing" type="range" min="0" max="60" value="0"> <span id="swing-val">0%</span></label>
+  <label>Humanize <input id="humanize" type="range" min="0" max="15" value="0"> <span id="humanize-val">0 ms</span></label>
+  <label>Delay <input id="delay" type="range" min="0" max="0.6" step="0.01" value="0"> <span id="delay-val">0</span></label>
+  <button id="play">Play</button>
+  <button id="stop">Stop</button>
+  <button id="record" class="secondary">Record MIDI</button> <span id="record-status">off</span>
+  <button id="export-wav" class="secondary">Export WAV (folded)</button>
+  <button id="export-tail" class="secondary">Export WAV (with tail)</button>
+  <button id="export-midi" class="secondary">Export MIDI</button>
+  <button id="export-stems" class="secondary">Export Stems</button>
+  <button id="midi-btn" class="secondary">Enable MIDI</button> <span id="midi-status">off</span>
+</section>
+<div id="playhead-wrap"><div id="playhead"></div><div id="step-highlight"></div></div>
+<section id="grids"></section>
+<div id="on-screen-keys">
+  <div class="keys-label">On-screen keys (fallback)</div>
+  <div id="keys"></div>
+</div>
+<div id="punch">Full WorkinWithAI Audio Engine compliance. Per-step velocity/probability, live MIDI record, filters, delay, stems. Free. Samples pinned to PreEight@d58301e4.</div>
+<script src="app.js"></script>
+</body>
+</html>
